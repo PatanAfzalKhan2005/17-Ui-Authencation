@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>AFZAL Auth | Secure Access</title>
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600&family=IBM+Plex+Sans:wght@300;400;500;600&display=swap"
+			rel="stylesheet"
+		/>
+		<link rel="stylesheet" href="style.css" />
+	</head>
+	<body data-page="auth">
+		<div class="app">
+			<header class="app-header" role="banner">
+				<div class="logo">AFZAL Auth</div>
+				<div class="header-right">
+					<div class="server-badge" aria-hidden="true">Local server: AFZAL</div>
+					<button class="theme-toggle" type="button" data-theme-toggle aria-label="Toggle theme">
+						<span>Light</span>
+						<span class="toggle-dot"></span>
+					</button>
+				</div>
+			</header>
+
+			<main class="auth-wrapper">
+				<section class="auth-card">
+					<div class="auth-visual">
+						<span class="eyebrow">Secure Workspace</span>
+						<h1>Welcome back to your secure admin space.</h1>
+						<p>
+							Manage users, analytics, and operations with a clean and modern
+							authentication flow.
+						</p>
+						<ul class="visual-list">
+							<li>Zero friction sign in</li>
+							<li>Role based access controls</li>
+							<li>Realtime security insights</li>
+						</ul>
+					</div>
+					<div class="auth-panel">
+						<div class="form-header">
+							<h2 data-form-title>Login</h2>
+							<p data-form-subtitle>Access your dashboard in seconds.</p>
+						</div>
+
+						<div class="form-tabs">
+							<button class="tab active" type="button" data-switch-to="login">Login</button>
+							<button class="tab" type="button" data-switch-to="signup">Sign Up</button>
+						</div>
+
+						<div class="form-container" data-form-container>
+							<form class="form-panel active" data-form="login">
+								<label class="field">
+									Email address
+									<input type="email" name="email" placeholder="you@email.com" required />
+									<span class="field-error" data-error></span>
+								</label>
+								<label class="field">
+									Password
+									<div class="input-group">
+										<input type="password" name="password" placeholder="Enter password" required />
+										<button class="ghost-button" type="button" data-toggle-password>Show</button>
+									</div>
+									<span class="field-error" data-error></span>
+								</label>
+								<div class="row between">
+									<label class="checkbox">
+										<input type="checkbox" name="remember" />
+										Remember me
+									</label>
+									<button class="link" type="button" data-switch-to="forgot">Forgot password?</button>
+								</div>
+								<button class="btn primary" type="submit" data-submit>Login</button>
+								<div class="socials">
+									<button class="btn ghost" type="button">Login with Google</button>
+									<button class="btn ghost" type="button">Login with GitHub</button>
+								</div>
+								<p class="form-message" data-form-message></p>
+							</form>
+
+							<form class="form-panel" data-form="signup">
+								<label class="field">
+									Full name
+									<input type="text" name="name" placeholder="Your name" required />
+									<span class="field-error" data-error></span>
+								</label>
+								<label class="field">
+									Email address
+									<input type="email" name="email" placeholder="you@email.com" required />
+									<span class="field-error" data-error></span>
+								</label>
+								<label class="field">
+									Password
+									<div class="input-group">
+										<input type="password" name="password" placeholder="Create password" required />
+										<button class="ghost-button" type="button" data-toggle-password>Show</button>
+									</div>
+									<div class="strength" data-strength>
+										<div class="strength-bar"></div>
+									</div>
+									<span class="field-error" data-error></span>
+								</label>
+								<label class="field">
+									Confirm password
+									<div class="input-group">
+										<input type="password" name="confirm" placeholder="Repeat password" required />
+										<button class="ghost-button" type="button" data-toggle-password>Show</button>
+									</div>
+									<span class="field-error" data-error></span>
+								</label>
+								<label class="checkbox">
+									<input type="checkbox" name="terms" required />
+									I agree to the terms and conditions
+								</label>
+								<button class="btn primary" type="submit" data-submit>Create account</button>
+								<p class="form-message" data-form-message></p>
+							</form>
+
+							<form class="form-panel" data-form="forgot">
+								<label class="field">
+									Email address
+									<input type="email" name="email" placeholder="you@email.com" required />
+									<span class="field-error" data-error></span>
+								</label>
+								<button class="btn primary" type="submit" data-submit>Send reset link</button>
+								<button class="btn ghost" type="button" data-switch-to="login">Back to login</button>
+								<p class="form-message" data-form-message></p>
+							</form>
+
+							<form class="form-panel" data-form="reset">
+								<label class="field">
+									New password
+									<div class="input-group">
+										<input type="password" name="password" placeholder="Enter new password" required />
+										<button class="ghost-button" type="button" data-toggle-password>Show</button>
+									</div>
+									<div class="strength" data-strength>
+										<div class="strength-bar"></div>
+									</div>
+									<span class="field-error" data-error></span>
+								</label>
+								<label class="field">
+									Confirm password
+									<div class="input-group">
+										<input type="password" name="confirm" placeholder="Repeat password" required />
+										<button class="ghost-button" type="button" data-toggle-password>Show</button>
+									</div>
+									<span class="field-error" data-error></span>
+								</label>
+								<button class="btn primary" type="submit" data-submit>Reset password</button>
+								<button class="btn ghost" type="button" data-switch-to="login">Back to login</button>
+								<p class="form-message" data-form-message></p>
+							</form>
+						</div>
+					</div>
+				</section>
+			</main>
+		</div>
+
+		<!-- Embedded dashboard (kept in same index for convenience) -->
+		<main class="dashboard-page hidden" aria-live="polite" data-dashboard>
+			<section class="dashboard-card">
+				<p class="eyebrow">Protected</p>
+				<h1>Welcome, <span data-user-name>User</span></h1>
+				<p>Your session is active. This is a demo dashboard view embedded in the index.</p>
+				<div class="dashboard-actions">
+					<button class="btn primary" type="button" data-logout>Logout</button>
+				</div>
+			</section>
+		</main>
+
+		<script type="module" src="script.js"></script>
+	</body>
+</html>

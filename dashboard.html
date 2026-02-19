@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AFZAL Auth | Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600&family=IBM+Plex+Sans:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-page="dashboard">
+    <div class="app">
+      <header class="app-header">
+        <div class="logo">AFZAL Auth</div>
+        <div class="header-right">
+          <div class="server-badge">Local server: AFZAL</div>
+          <button class="theme-toggle" type="button" data-theme-toggle>
+            <span>Light</span>
+            <span class="toggle-dot"></span>
+          </button>
+        </div>
+      </header>
+
+      <main class="dashboard-page">
+        <section class="dashboard-card">
+          <p class="eyebrow">Protected</p>
+          <h1>Welcome, <span data-user-name>User</span></h1>
+          <p>Your session is active. This is a demo dashboard page.</p>
+          <button class="btn primary" type="button" data-logout>Logout</button>
+        </section>
+      </main>
+    </div>
+
+    <script type="module" src="script.js"></script>
+  </body>
+</html>
